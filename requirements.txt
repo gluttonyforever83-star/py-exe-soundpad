@@ -1,0 +1,6 @@
+numpy
+sounddevice
+soundfile
+customtkinter
+keyboard
+pydub
